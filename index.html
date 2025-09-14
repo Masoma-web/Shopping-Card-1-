@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WIXDORA - فروشگاه آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>خوشامدید به فروشگاه انلاین ویکس درا</h1>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="product">
+        <img src="1.jfif" alt="مک لپتاب">
+        <h2> لبتاب مک</h2>
+        <p class="price">35,000 Afg</p>
+        <button onclick="addToCart('مک لپتاب', 35000)">افزودن به سبد</button>
+      </div>
+      <div class="product">
+        <img src="2.jfif" alt="هدفون 5G">
+        <h2> هدفون 5 جی</h2>
+        <p class="price">2,000 Afg</p>
+        <button onclick="addToCart('هدفون 5 جی', 2000)">افزودن به سبد</button>
+      </div>
+      <div class="product">
+        <img src="3.jfif" alt="لپتاب HP">
+        <h2>لپتاب HP</h2>
+        <p class="price">28,000 Afg</p>
+        <button onclick="addToCart('لپتاب HP', 28000)">افزودن به سبد</button>
+      </div>
+      <div class="product">
+        <img src="4.jfif" alt="آیفون 16 پرومکس">
+        <h2>آیفون 16 پرومکس</h2>
+        <p class="price">90,000 Afg</p>
+        <button onclick="addToCart('آیفون 16 پرومکس', 90000)">افزودن به سبد</button>
+      </div>
+      <div class="product">
+        <img src="5.jfif" alt="Galaxy S24">
+        <h2> 'Galaxy S24'</h2>
+        <p class="price">30,000 Afg</p>
+        <button onclick="addToCart(' Galaxy S24', 30000)">افزودن به سبد</button>
+      </div>
+    </section>
+
+    <section class="cart">
+      <h2>سبد خرید</h2>
+      <ul id="cart-items"></ul>
+      <p id="total">جمع کل: 0 Afg</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>تهیه شده توسط معصومه رضایی - 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
